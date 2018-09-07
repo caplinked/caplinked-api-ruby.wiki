@@ -8,4 +8,4 @@ Core information security endpoints for managing your virtual data room capabili
 
 Visit [Caplinked](https://www.caplinked.com/data-protection-api/) for more information.
 
-[Example Code](https://github.com/caplinked/caplinked-api-ruby/wiki/Example-File-Upload)
+[Example File Upload](https://github.com/caplinked/caplinked-api-ruby/wiki/Example-File-Upload)
