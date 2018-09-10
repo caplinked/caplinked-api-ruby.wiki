@@ -26,7 +26,7 @@ team = client.create_team(
     allowed_workspaces: 1,
     allowed_admins: 1,
     drm_enabled: false,
-    watermakring: false,
+    watermarking: false,
     suppress_email: false
   }
 )
