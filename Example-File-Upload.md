@@ -3,8 +3,9 @@
 The sample code below assumes you have an Organization and an administrator. It starts by initializing the caplinked client and gives an example of pulling your user. Following that it uses the file upload flow. This includes creating a team, workspace and folder for the files to be uploaded. Finally it provides a _One Time_ download load link to the files uploaded.
 
 #### Requirements
-* Ruby 2.0
+* Ruby 2.0 or greater
 
+## Installation
 ```bash
 gem install caplinked-api
 ```
